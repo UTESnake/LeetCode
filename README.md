@@ -1,14 +1,8 @@
-# LeetCode Solutions
 
-My LeetCode solutions and coding practice.
+# Hi, I'm UTESnake 👋
 
-## Topics
-- SQL / Database
-- Python
-- Data Structures and Algorithms
+## 💻 LeetCode Progress
 
-## Goal
-Improve my problem-solving and programming skills.
+[![LeetCode Stats](https://leetcard.jacoblin.cool/LEETCODE_USERNAME?theme=dark)](https://leetcode.com/u/LEETCODE_USERNAME/)
 
-## LeetCode Profile
-[View my LeetCode profile](https://leetcode.com/u/LEETCODE_/)
+I am improving my problem-solving and SQL skills through daily LeetCode practice.
